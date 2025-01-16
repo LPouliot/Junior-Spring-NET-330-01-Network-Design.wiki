@@ -8,7 +8,7 @@
 
 [Lab 1-2](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-1%E2%80%902)
 
-[Lab 1-3]()
+[Lab 1-3](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-1%E2%80%903)
 
 [Assignment 1-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901)
 
