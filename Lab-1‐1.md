@@ -56,6 +56,8 @@ Lily (me)
 
 ![image](https://github.com/user-attachments/assets/1ec2273d-7fc2-495c-b14a-b5892c057fce)
 
+***
+
 ## Troubleshooting:
 
 The router is stuck and will not recognize the commands needed
@@ -68,7 +70,10 @@ Solution:
 >
 > rommon 2 > boot
 
+Resources Used:
+* https://community.cisco.com/t5/routing/read-only-rommon-initialized/td-p/1580815 
 
+***
 
 **Subnet for Foster is 192.168.3.0/24**
 * Subnet for Skiff is 192.168.1.0/24
@@ -77,6 +82,23 @@ Solution:
 
 **Configure appropriate IP's on the Laptop and server (Use Bootable Kali - see below)**
 
+> Router> enable
+>
+> Router# config t
+>
+> Router (config)# do show interface
+>
+> Router (config)# interface FastEthernet0/0
+>
+> Router (config-if)# ip address 192.168.3.1 255.255.255.0
+>
+> Router (config-if)# exit
+>
+> Router (config)# interface FastEthernet0/1
+>
+> Router (config-if)# ip address 192.168.1.1 255.255.255.0
+>
+> Router (config)# copy run start
 
 
 **Ping server from laptop**
