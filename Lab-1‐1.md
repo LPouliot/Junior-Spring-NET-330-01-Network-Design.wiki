@@ -62,6 +62,11 @@ The router is stuck and will not recognize the commands needed
 
 Solution:
 
+> Due to the router booting into read-only rommon mode:
+>
+> rommon 1 > confreg 0x2102
+>
+> rommon 2 > boot
 
 
 
