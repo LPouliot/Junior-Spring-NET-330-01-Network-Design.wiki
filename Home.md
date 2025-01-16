@@ -24,3 +24,5 @@ Technology Requirements: Programs used in class are available on the Foster work
 
 ## [Cisco 1841 router reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
 
+## Break Key In PuTTY
+*  "CTRL" + "BREAK"
