@@ -4,13 +4,13 @@ In class, working in groups, we will build the following
 
 ![image](https://github.com/user-attachments/assets/88d9f2af-e7aa-46ff-8f12-8a5ef389c843)
 
-### Equipment:
+## Equipment:
 
 * 1841 router will be an 1841 router!
 * 2960 switches can be small Netgear switches for simplicity
 * Laptop/server can be Foster Workstations booted to Kali Linux Thumbdrives 
 
-### Connections:
+## Connections:
 
 **Use ethernet cables to connect gear:**
 * Use Ethernet ports on the 1841 (and not the Serial ports)
@@ -43,10 +43,10 @@ In class, working in groups, we will build the following
 
 **Take notes for your tech journal - we will be consoling into Cisco gear often!**
 
-### Submit: screenshot of successful ping
+## Submit: screenshot of successful ping
 
 
-### Practice Saving Router config
+## Practice Saving Router config
 
 **Go back to Real-Time mode (clock)**
 
@@ -57,7 +57,7 @@ In class, working in groups, we will build the following
 **Power back on - Check router config to make sure Interface IP's are still there**
 
 
-### Booting Classroom NUCS to Kali Linux
+## Booting Classroom NUCS to Kali Linux
 
 **Plug the USB Thumbdrive into the powered off workstation**
 
