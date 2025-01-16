@@ -54,7 +54,7 @@ Lily (me)
 
 * Click Open - Hit Enter and you should have access!
 
-![image](https://github.com/user-attachments/assets/1ec2273d-7fc2-495c-b14a-b5892c057fce)
+![image](https://github.com/user-attachments/assets/f154f89a-4ea5-4572-bb8c-ea52bbf26d0f)
 
 ***
 
