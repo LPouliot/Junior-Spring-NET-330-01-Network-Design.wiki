@@ -13,8 +13,6 @@
 ## Text(s) and Technology Requirements
 
 Primary Textbook: John Wu and David Irwin, Introduction to Computer Networks and Cybersecurity, CRC Press, 2016. Available online at 
-[https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9781466572133/?ar&orpq&email=^u]
-
 (https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9781466572133/?ar&orpq&email=%5Eu)
 
 Technology Requirements: Programs used in class are available on the Foster workstations, but you can also install these programs on your personal machines:
