@@ -17,7 +17,7 @@ In class, working in groups, we will build the following
 ---
 
 **Console into the 1841 using a USB console cable and Putty:**
-* Ensure it's in the console port of the 1841
+* Ensure the connecter to the 1841 to the computer is in the console port of the 1841 
 * Plug serial console cable (light blue) into USB port on Workstation
 
 * Open Device Manager to see what COM port it is using:
