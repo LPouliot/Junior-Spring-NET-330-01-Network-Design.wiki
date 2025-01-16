@@ -100,6 +100,26 @@ Resources Used:
 
 **Configure appropriate IP's on the Laptop and server (Use Bootable Kali - see below)**
 
+Change IPv4 Config in Kali:
+
+> Icon
+>
+> Settings
+>
+> Edit Wireless Connection 1
+>
+> Setting Icon
+>
+> IPv4 Settings
+
+
+> Computer One:  192.168.3.2
+> 
+> Computer Two: 192.168.1.2
+>
+> Gateway/Router Interface: 192.168.3.1
+
+![image](https://github.com/user-attachments/assets/b08ba1ac-3acd-44fb-aca7-10f5fa7e1351)
 
 **Ping server from laptop**
 
@@ -107,6 +127,7 @@ Resources Used:
 
 ## Submit: screenshot of successful ping
 
+![image](https://github.com/user-attachments/assets/4df699e0-2f08-40c2-958e-7d1388ac43a6)
 
 
 ## Practice Saving Router config
