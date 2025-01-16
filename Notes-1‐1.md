@@ -4,53 +4,53 @@
 
 ### Letter
 
-Look up recipient address
+**Look up recipient address**
 * Phone Book? Other Directory?
 * Get zip code and street address
 
-Put in addressed envelope
+**Put in addressed envelope**
 * Write recipient and return address on envelope
 
-Put letter in mailbox
+**Put letter in mailbox**
 
-Mail carrier picks letter up
+**Mail carrier picks letter up**
 * Takes letter to local post office
 
-Post Office sorts and sends to next PO facility
+**Post Office sorts and sends to next PO facility**
 * Uses zip code
 
-How does PO know where to send next?
+**How does PO know where to send next?**
 * Postal Service has “routing lists”
 
-Ends up at local PO of recipient
+**Ends up at local PO of recipient**
 
-Mail Carrier delivers to recipient
+**Mail Carrier delivers to recipient**
 * Uses street address
 
 
 ### Network Data
 
-Look up recipient address
+**Look up recipient address**
 * Domain Name System (DNS)
 * Convert Hostname to IP address
 
-Add “headers” to data (encapsulate)
+**Add “headers” to data (encapsulate)**
 * Prepend bits for recipient and sender IP address to data
 
-Send packet to network interface controller (NIC)
+**Send packet to network interface controller (NIC)**
 
-Transmits onto network
+**Transmits onto network**
 * Sent to local router (aka Default Gateway)
 
-Router sends packet to next router
+**Router sends packet to next router**
 * Uses Network part of IP address
 
-How does router know where to send next?
+**How does router know where to send next?**
 * “Routing table” of IP networks
 
-Ends up at local router of recipient
+**Ends up at local router of recipient**
 
-Router and switches send to recipient
+**Router and switches send to recipient**
 * Uses Host part of IP address and MAC address
 
 ## OSI Model
