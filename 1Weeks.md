@@ -1,6 +1,6 @@
 ## Week 1: IP Review
 
-[Notes]()
+[Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-1%E2%80%901)
 
 [Readings](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Readings-1%E2%80%901)
 
