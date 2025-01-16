@@ -2,7 +2,7 @@
 
 [Notes]()
 
-[Readings]()
+[Readings](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Readings-1%E2%80%901)
 
 [Lab 1-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-1%E2%80%901)
 
