@@ -17,19 +17,32 @@ In class, working in groups, we will build the following
 ---
 
 **Console into the 1841 using a USB console cable and Putty:**
+* Ensure it's in the console port of the 1841
 * Plug serial console cable (light blue) into USB port on Workstation
+
 * Open Device Manager to see what COM port it is using:
+
+![image](https://github.com/user-attachments/assets/53e09869-fbc0-4e3b-b0a6-e1ce46b8fb75)
+>
+> COM3
+
 * Connect cable to console port (also light blue) on router
+
 * Power on switch (plug it in if not already running)
+
 * Open Putty on Workstation
+
 * Under Connection - Go to Serial and enter the following:
+
 * Serial Line to Connect: COM port from Step 2
 * * Bits per sec    :  9600 
 * * Data bits       :     8 
 * * Parity          :  none 
 * * Stop bits       :     1 
 * * Flow control    :  none
+
 * Under Session - Select Serial and change the COM port to the # from Step 2:
+
 * Click Open - Hit Enter and you should have access!
 
 **Subnet for Foster is 192.168.3.0/24**
@@ -44,6 +57,7 @@ In class, working in groups, we will build the following
 **Take notes for your tech journal - we will be consoling into Cisco gear often!**
 
 ## Submit: screenshot of successful ping
+
 
 
 ## Practice Saving Router config
