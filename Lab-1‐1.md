@@ -121,6 +121,9 @@ Change IPv4 Config in Kali:
 
 ![image](https://github.com/user-attachments/assets/b08ba1ac-3acd-44fb-aca7-10f5fa7e1351)
 
+![image](https://github.com/user-attachments/assets/2bcd7644-25cf-4bce-b686-b40d4d46cd87)
+
+
 **Ping server from laptop**
 
 **Take notes for your tech journal - we will be consoling into Cisco gear often!**
@@ -128,6 +131,8 @@ Change IPv4 Config in Kali:
 ## Submit: screenshot of successful ping
 
 ![image](https://github.com/user-attachments/assets/4df699e0-2f08-40c2-958e-7d1388ac43a6)
+
+![image](https://github.com/user-attachments/assets/e13c6109-5aed-4aa1-bc92-1c92401d0917)
 
 
 ## Practice Saving Router config
