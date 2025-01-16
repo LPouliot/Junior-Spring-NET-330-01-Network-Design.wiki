@@ -161,6 +161,84 @@ Tricky bit:
 * Host ID is whatever is left over
 * Subnet Mask – defines how many bits are in the Net ID
 
+**Example:**
+
+Binary IP Address:
+* 10000001101010100001001011011100 
+
+Translated to dotted decimal:
+* 129.170.18.220
+
+Subnet mask is /24 
+* Means first 24 bits are Network ID
+
+So,
+* Network ID is 129.170.18
+* Host ID is 220
+
+=
+
+An organization “owns” 129.170.0.0/16
+
+This means they can assign any IP address from 129.170.0.1 to 129.170.255.254
+
+Subnet Masks also written in dotted decimal
+* /16 is also 255.255.0.0
+* /24 is 255.255.255.0
+* Basically – all 1’s for the Network ID
+
+## Anatomy of an IPv4 Address
+
+![image](https://github.com/user-attachments/assets/b68bbb00-7466-48ec-bacb-4f5ba671eca2)
+
+Each device on a network must be uniquely identified at the Network layer.
+
+For IPv4, a 32 bit source and destination address is contained in each packet.
+
+## Anatomy of an IPv4 Address
+
+![image](https://github.com/user-attachments/assets/e383211b-2024-4593-a579-ea93de0c1607)
+
+Devices use binary logic and work with strings of binary numbers.  For us, the decimal equivalent is much easier to use and remember.
+
+![image](https://github.com/user-attachments/assets/a50b76c2-eb30-4cd9-af3c-e70b058eb3ef)
+
+To identify a path or "route" through a network, the address must be composed of two parts:
+* Network portion
+* Host portion
+
+
+![image](https://github.com/user-attachments/assets/973f8407-2873-48c9-9752-db8c0b8347da)
+
+Network Portion:
+* Some portion of the high-order bits represents the network address.
+* At Layer 3, we define a network as a group of hosts that have identical bit patterns in the network address portion of their addresses.
+
+![image](https://github.com/user-attachments/assets/98d34e85-b12b-44ed-b908-3ad33b7acce6)
+
+=
+
+![image](https://github.com/user-attachments/assets/0d7aeeb8-6e84-4dc9-9db1-77dfe5027f69)
+
+Host Portion:
+* There are a variable number of bits that are called the host portion of the address.
+* The number of bits used in this host portion determines the number of hosts that we can have within the network.
+
+![image](https://github.com/user-attachments/assets/1cf84814-8414-4e7d-80fc-2fa36e0660b4)
+
+## Types of Addresses in an IPv4 Network Range
+
+Three types:
+
+![image](https://github.com/user-attachments/assets/271d130c-65c1-4be1-a03a-82b80e5ad844)
+
+### Network and Broadcast addresses
+### CANNOT
+### be assigned to a host.
+
+
+
+
 
 
 
