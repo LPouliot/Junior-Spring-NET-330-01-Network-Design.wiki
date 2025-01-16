@@ -137,5 +137,41 @@ Physical Layer (1)
 * Also like a street address
 
 
+## Network Addressing: IP Address
+
+32-bit number
+
+Typically displayed as four 8-bit numbers with dots in between 
+* called dotted decimal notation
+* Each 8-bit number is called an octet
+
+Binary IP Address:
+* 10000001101010100001001011011100
+
+Translated to dotted decimal:
+* 129.170.18.220
+
+IP Address includes both the Network ID (zip code) **and** Host ID (street address)
+
+Net ID is always at the beginning
+
+Tricky bit:
+* IP address is always 32 bits but…
+* Net ID can be different lengths – anywhere from 8 to 30 bits.
+* Host ID is whatever is left over
+* Subnet Mask – defines how many bits are in the Net ID
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
