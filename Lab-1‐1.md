@@ -46,9 +46,24 @@ Lily (me)
 * * Stop bits       :     1 
 * * Flow control    :  none
 
+![image](https://github.com/user-attachments/assets/f08f18ea-7217-46fa-8198-d427a5d93abb)
+
 * Under Session - Select Serial and change the COM port to the # from Step 2:
 
+![image](https://github.com/user-attachments/assets/17ea0679-c047-4208-9d41-4d1226ab0b10)
+
 * Click Open - Hit Enter and you should have access!
+
+![image](https://github.com/user-attachments/assets/1ec2273d-7fc2-495c-b14a-b5892c057fce)
+
+## Troubleshooting:
+
+The router is stuck and will not recognize the commands needed
+
+Solution:
+
+
+
 
 **Subnet for Foster is 192.168.3.0/24**
 * Subnet for Skiff is 192.168.1.0/24
@@ -56,6 +71,8 @@ Lily (me)
 **Configure appropriate IP's on the router FastEthernet Interfaces**
 
 **Configure appropriate IP's on the Laptop and server (Use Bootable Kali - see below)**
+
+
 
 **Ping server from laptop**
 
