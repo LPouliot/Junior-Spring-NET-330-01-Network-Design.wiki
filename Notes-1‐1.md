@@ -123,5 +123,19 @@ Physical Layer (1)
 >
 > FedEx
 
+## Network Addressing
+
+**3 components to a computers network address**
+
+1. Network ID: First part of IP Address
+* Think ZIP Code
+
+1. Host ID: Second part of IP Addres
+* Think street address
+
+1. MAC Address: Unique to every network adapter
+* Also like a street address
+
+
 
 
