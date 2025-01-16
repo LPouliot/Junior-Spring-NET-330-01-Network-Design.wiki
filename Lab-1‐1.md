@@ -2,6 +2,11 @@
 
 In class, working in groups, we will build the following
 
+## GROUP:
+Molly
+Natalie 
+Lily (me)
+
 ![image](https://github.com/user-attachments/assets/88d9f2af-e7aa-46ff-8f12-8a5ef389c843)
 
 ## Equipment:
@@ -32,7 +37,7 @@ In class, working in groups, we will build the following
 
 * Open Putty on Workstation
 
-* Under Connection - Go to Serial and enter the following:
+* Under Connection - Go to Serial and enter the following: 
 
 * Serial Line to Connect: COM port from Step 2
 * * Bits per sec    :  9600 
