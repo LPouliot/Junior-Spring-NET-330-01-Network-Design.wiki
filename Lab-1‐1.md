@@ -80,8 +80,6 @@ Resources Used:
 
 **Configure appropriate IP's on the router FastEthernet Interfaces**
 
-**Configure appropriate IP's on the Laptop and server (Use Bootable Kali - see below)**
-
 > Router> enable
 >
 > Router# config t
@@ -99,6 +97,8 @@ Resources Used:
 > Router (config-if)# ip address 192.168.1.1 255.255.255.0
 >
 > Router (config)# copy run start
+
+**Configure appropriate IP's on the Laptop and server (Use Bootable Kali - see below)**
 
 
 **Ping server from laptop**
