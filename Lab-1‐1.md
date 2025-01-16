@@ -14,8 +14,8 @@ In class, working in groups, we will build the following
 
 **Use ethernet cables to connect gear:**
 * Use Ethernet ports on the 1841 (and not the Serial ports)
--
--
+---
+
 **Console into the 1841 using a USB console cable and Putty:**
 * Plug serial console cable (light blue) into USB port on Workstation
 * Open Device Manager to see what COM port it is using:
