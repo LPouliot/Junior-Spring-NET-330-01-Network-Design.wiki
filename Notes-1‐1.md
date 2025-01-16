@@ -27,7 +27,7 @@
 **Mail Carrier delivers to recipient**
 * `Uses street address`
 
-
+=
 ### Network Data
 
 **Look up recipient address**
