@@ -19,3 +19,6 @@ Technology Requirements: Programs used in class are available on the Foster work
 [Wireshark](https://www.wireshark.org/download.html)
 
 [Packet Tracer 8.1.1 (This is what we have in the lab - if you install 8.2 on your computer, you will have version issues!)](https://drive.google.com/drive/folders/1ujHkRM_8r2dGSNQww2Csmjyk6Fvjx4IO?usp=sharing)
+
+## [Cisco 1841 router reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
+
