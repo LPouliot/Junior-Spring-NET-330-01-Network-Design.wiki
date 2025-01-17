@@ -71,7 +71,35 @@ Use of the network layer:
 
 ## 10.1.2 Network Layer Functions
 
+Datagram Routing in the Internet:
+> Datagrams move hop-by-hop through routers from a source subnet to a destination subnet.
+>
+> Routers handle the bottom three layers of the protocol stack and process both IP and MAC addresses.
+>
+> Source hosts encapsulate transport layer segments into datagrams, which move up and down the protocol stack during transit.
 
+Role of Hosts and Routers:
+>
+> Network layer protocols are implemented in both hosts and routers.
+> Client OS (e.x., Windows XP/7) supports one NIC without routing/forwarding capabilities.
+>
+> Server OS (e.x., Windows Server 2008) can be configured to route/forward between multiple NICs.
+
+Routing and Forwarding:
+* Routing:
+> Routers maintain routing tables, learning routes through algorithms and communication with other routers.
+>
+> Routing tables map destination subnet IPs to the next hop interface IPs.
+
+* Forwarding:
+> Routers or layer 3 switches direct packets from input to output ports based on the routing table.
+>
+> This process is akin to travelers planning trips and switching flights at airports.
+
+Network Layer Services:
+> Provides both connectionless (e.g., IP over Ethernet) and connection-oriented (e.g., ATM virtual circuits) services.
+>
+> ATM is used for Internet backbone connections and as leased circuits for ISP access links between subscriber and provider edge routers.
 
 
 
