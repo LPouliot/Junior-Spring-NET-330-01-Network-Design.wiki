@@ -12,7 +12,7 @@
 
 [Assignment 1-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901)
 
-[Week 1 Stuff I should have known before Ginter made me do the lab]()
+[Week 1 Stuff I should have known before Ginter made me do the lab](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Ginter-1%E2%80%901)
 
 
 ***
