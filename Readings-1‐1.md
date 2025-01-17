@@ -6,7 +6,7 @@
 
 By: Chwan-Hwa Wu; J. David Irwin
 
-[https://learning.oreilly.com/library/view/-/9781466572133/?arLinks to an external site.](https://learning.oreilly.com/library/view/-/9781466572133/?ar) 
+https://learning-oreilly-com.cobalt.champlain.edu/library/view/introduction-to-computer/9781466572133/ 
 
 ## Chapter 10:
 
