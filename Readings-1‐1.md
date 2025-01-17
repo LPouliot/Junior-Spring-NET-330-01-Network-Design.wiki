@@ -176,5 +176,37 @@ Connection Setup in SVCs:
 Data Flow:
 > Once the connection is established, cells flow from the source (left edge router) to the destination (right edge router) over the SVC.
 
+## 10.3 Connectionless Datagram Forwarding
 
+AIP datagram network.
+
+![image](https://github.com/user-attachments/assets/0e3ca4e8-5bb0-49c6-9fd2-2e560ae00bd0)
+
+> The IP network is connectionless, and no call setup is required at the network layer. The routers possess no state information concerning end-to-end connections, and packets are forwarded using the destination host IP address. 
+> 
+> However, packets between the same source-destination pair may take different paths through the network and may not arrive in the original order sent by the source host. There is no QoS and no reliable delivery guarantee.
+
+## Example 10.2: The IP Address Prefix Employed in a Routing/Forwarding Table
+
+Table 10.1:
+* The Destination IP Address Range and Corresponding Router Interface for Forwarding
+
+<!--StartFragment-->
+Destination address range |   | Router interface
+-- | -- | --
+11001000 11010111 00000000 00000000 |   |  
+through |   | 0
+11001000 11010111 00001111 11111111 |   |  
+  |   |  
+11001000 11010111 00001000 00000000 |   |  
+through |   | 1
+11001000 11010111 00001000 11111111 |   |  
+  |   |  
+11001000 11010111 00010000 00000000 |   |  
+through |   | 2
+11001000 11010111 00011111 11111111 |   |  
+  |   |  
+otherwise |   | 3
+
+<!--EndFragment-->
 
