@@ -236,10 +236,74 @@ Three types:
 ### CANNOT
 ### be assigned to a host.
 
+## Network Address
+
+![image](https://github.com/user-attachments/assets/44375cb7-1850-422a-bf8b-d420e548228b)
+
+Standard way to reference a network (Lowest Address).
+
+All hosts in the network will have the same network bits.
+
+Cannot be assigned to a device.
+
+Each host bit in this address will be 0.
+
+## Broadcast Address
+
+![image](https://github.com/user-attachments/assets/27ca4c3b-1622-4c47-81a9-11902de38bde)
+
+The destination address of a single packet used to communicate to all hosts in a network (Highest Address)
+
+Cannot be assigned to a device.
+
+Each host bit in this address will be 1.
+
+## Host Address
+
+![image](https://github.com/user-attachments/assets/e0da42a2-aad6-45d3-9a38-8a01784b1aff)
+
+The unique address assigned to each device on the network.
+
+Assign any address between the network address (192.168.10.0) and the broadcast address (192.168.10.255).
+
+Addresses 192.168.10.1  through  192.168.10.254.
+
+## Types of Communication in an IPv4 Network
+
+![image](https://github.com/user-attachments/assets/ce649931-6c52-4c8c-b7d9-5887b9a2a083)
+
+## Unicast Communications
+
+The process of sending a packet from one host to an individual host.
+
+![image](https://github.com/user-attachments/assets/97ea3868-2266-4552-a90c-60e6341f5901)
+
+## Broadcast Communications
+
+The process of sending a packet from one host to all hosts in the network.
+
+![image](https://github.com/user-attachments/assets/1d190dea-3a23-42e5-9d8a-71f50fcc633d)
+
+Broadcasts are not forwarded by a router unless specifically
+configured to do so.
+
+The bits in the host portion of a broadcast address will be
+all 1s.
+
+## Multicast Addressing
+
+IP range 224.0.0.0 to 239.255.255.255 reserved for multicasting
+
+Multicasting uses UDP
+
+Hosts must choose to join a multicast group on a specific network interface
+
+Routers send traffic to these hosts based on the routing information they have
 
 
+## Reserved and Special Purpose Addresses
 
-
+![image](https://github.com/user-attachments/assets/9db92792-e92a-4308-9d95-6f291be9d747)
 
 
 
