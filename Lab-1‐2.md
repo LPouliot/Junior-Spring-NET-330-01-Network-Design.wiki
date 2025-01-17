@@ -11,3 +11,9 @@ Once your account is active, if you want to have Packet Tracer on your personal 
 PacketTracer 8.1.1 is on all CNCS Lab computers so you can run it on them if you do not want to install on personal system.
 
 ## Please submit a note saying that you registered and installed/run Packet Tracer successfully.
+
+
+![image](https://github.com/user-attachments/assets/76e088cf-59c6-4b54-a91d-658d9e2208f9)
+
+
+All Done!
