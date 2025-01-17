@@ -11,9 +11,28 @@
 **Subnet for Foster is 192.168.3.0/24**
 * Subnet for Skiff is 192.168.1.0/24
 
-**Configure appropriate IP's on the router FastEthernet Interfaces**
+CNCS Router
+>
+> FastEthernet 0/0 - Foster Switch FastEthernet 0/1
+>
+> FastEthernet 0/1 - Skiff Switch FastEthernet 0/1
 
-**Configure appropriate IP's on the Laptop and server**
+Foster Switch
+>
+> FastEthernet 0/2 - Foster Laptop FastEthernet0
+
+Skiff Switch
+>
+> FastEthernet 0/2 - Skiff Server FastEthernet0
+
+On CNCS Router:
+* Assign the IP 192.168.3.1 and subnet mask 255.255.255.0 to the Interface connected to the Foster Network
+* Assign the IP 192.168.1.1 and subnet mask 255.255.255.0 to the Interface connected to the Skiff Network
+
+Configure IP's subnet mask and Default Gateway on the Laptop and Server:
+* On the Laptop assign 192.168.3.20, mask 255.255.255.0 and 192.168.3.1 as the Gateway
+* On the Server assign 192.168.1.40 Mask 255.255.255.0 and 192.168.1.1 as the Gateway
+
 
 **Ping server from laptop**
 
