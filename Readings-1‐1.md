@@ -309,8 +309,9 @@ Table 10.6
 
 The following packet is sent from 192.168.1.20 to the broadcast address 255.255.255.255:
 
-`- Ipv4: Src = 192.168.1.20, Dest = 255.255.255.255, Next Protocol = UDP, Packet ID = 52540, Total IP Length = 137
-`
+`- Ipv4: Src = 192.168.1.20, Dest = 255.255.255.255, Next Protocol = UDP, Packet ID = 52540, Total IP Length = 137`
+
+
 `- Versions: IPv4, Internet Protocol; Header Length = 20`
 
 `Version:  (0100....) IPv4, Internet Protocol`
@@ -349,10 +350,160 @@ The following packet is sent from 192.168.1.20 to the broadcast address 255.255.
 
 `DestinationAddress: 255.255.255.255`
 
+***
+***
 
+## 10.9 The IPv4 Address
 
+## 10.9.1 Network Interface and IP address
 
+Figure 10.12
+* An IP addressing scheme.
 
+![image](https://github.com/user-attachments/assets/87a2fc1e-8a22-44e5-bf73-0480df86046f)
+
+> An IPv4 address is a 32-bit identifier for a host or router interface, as shown in Figure 10.12. Although the IPv4 address is listed for convenience as a 4-byte decimal number, e.g., 131.204.1.1, it is the corresponding binary number, i.e., 10000011 110011001100 00000001 00000001, that is actually used in processing an IP address. 
+>
+> The first 8 bits correspond to 131, the next 8 bits correspond to 204, etc. In this case, the interface is a network module (or NIC) with one physical link. Client hosts typically have one interface, while routers typically have at least two. Servers may have one or more interfaces. There is one IP address and one MAC address associated with each interface.
+
+## 10.9.2 Subnet
+
+Figure 10.13
+* A Network consisting of three subnets.
+
+![image](https://github.com/user-attachments/assets/f3e0dffd-b852-402c-ab09-15240db5bccb)
+
+> The network in Figure 10.12 can be viewed as shown in Figure 10.13 as an interconnection of three subnets. Each IP address has a subnet part, i.e., the high order bits (or prefix), and a host part (or host ID), i.e., the low order bits. 
+>
+> Hosts within the same subnet have interfaces with a common portion, i.e., the high order bits, of the IP address, and can communicate with one another without the services of the router. The IP address prefix for three subnets is 131.204.1, 131.204.2, and 131.204.3. The host part of the IP address for the left-top host is 2.
+
+Figure 10.14
+* A subnet is an isolated island of interfaces.
+
+![image](https://github.com/user-attachments/assets/3d75a4b1-c3e9-41f4-b3ba-eff5992e7413)
+
+> Traditionally, the gateway of each subnet has a host part (or host ID) = 1. For example, 131.204.1.1 is the gateway of subnet 131.204.1.0, where the host ID = 0 represents the subnet and cannot be used to represent any interface. In Figure 10.14, a subnet is represented by its IP address prefix and the number of bits contained in this prefix. For example, 131.204.1.0/24 identifies the left-top subnet which has a 24-bit 
+prefix.
+>
+> Within a network, like the one shown in Figure 10.14, a subnet can be determined by simply detaching each interface from its hosts and router. A switch/hub is a layer 2 device that does not have any interface and is transparent. Then, these interfaces form an island of isolated networks, each one of which is a subnet.
+
+## 10.9.3 Network ID, Subnet ID and Host ID
+
+Figure 10.16
+* An example IP address.
+
+![image](https://github.com/user-attachments/assets/846ab4a0-6afd-41f1-b55d-a4ebb416cca9)
+
+Table 10.12
+* Address Class Parameters
+
+<!--StartFragment-->
+Class | Prefix length | MSB | The range of MSByte
+-- | -- | -- | --
+Class A | Network ID: 1 byte | MSB = 0 | 0 < MSByte < 127
+Class B | Network ID: 2 byte | MSBs = 10 | 128 ≤ MSByte ≤ 191
+Class C | Network ID: 3 byte | MSBs = 110 | 192 ≤ MSByte ≤ 223
+Class D |   | MSBs = 1110 | 224 ≤ MSByte ≤ 239 (Multicast)
+
+<!--EndFragment-->
+
+Table 10.13
+* Early Recipients of a Class A IP Address
+
+<!--StartFragment-->
+Class A IP address | Organization | Assigned date
+-- | -- | --
+008.0.0.0 | Level 3 Communications, Inc. | 1992-12
+009.0.0.0 | IBM | 1992-08
+012.0.0.0 | AT&T Bell Laboratories | 1995-06
+013.0.0.0 | Xerox Corporation | 1991-09
+015.0.0.0 | Hewlett-Packard Company | 1994-07
+017.0.0.0 | Apple Computer Inc. | 1992-07
+018.0.0.0 | MIT | 1994-01
+
+<!--EndFragment-->
+
+IP Address Structure:
+> An IP address consists of a network ID, subnet ID, and host ID.
+> 
+> Auburn University's network address is 131.204.0.0/16 (Class B) with a 16-bit prefix.
+>  
+> The broadcast address is 131.204.255.255.
+> 
+> Reserved addresses:
+> 
+> 131.204.0.0 represents the network.
+> 
+> 131.204.255.255 is the broadcast address.
+
+Address Classes:
+> Class A: One-byte network ID (e.g., MIT’s network ID = 18), with 3 bytes for subnet and host IDs.
+> 
+> Class B: Two-byte network ID.
+> 
+> Class C: Three-byte network ID.
+> 
+> Class D: Used for multicast groups (e.g., Dow Jones multicast IP = 224.0.18.2).
+
+Special IP Addresses:
+> Loopback Range: 127.0.0.0 to 127.255.255.255 used for local host communication (e.g., 127.0.0.1 returns messages to the sender).
+> 
+> Zero Address Range: 0.0.0.0 to 0.255.255.255 is not part of the normal Class A range.
+> 
+> 0.0.0.0 is used to represent any IP address for default routing.
+
+Address Allocation:
+> ICANN is responsible for allocating IP addresses, managing DNS, assigning domain names, and resolving disputes.
+> 
+> Some Class A addresses were allocated in the early 1990s. IPv4 assignment details are maintained by ICANN.
+
+Notable Example:
+> A hacker prank involved convincing an administrator that sensitive data was stored at 127.0.0.1, leading to confusion and a failed lawsuit.
+
+## 10.9.4 Private IP Addresses
+
+Table 10.14
+* The Range of Private Addresses
+
+<!--StartFragment-->
+Class | Private start address | Private finish address
+-- | -- | --
+A | 10.0.0.0 | 10.255.255.255
+B | 172.16.0.0 | 172.31.255.255
+C | 192.168.0.0 | 192.168.255.255
+
+<!--EndFragment-->
+
+Private IP Addresses:
+> Reserved ranges exist for Classes A, B, and C to address IPv4 shortages (e.g., 10.0.0.0 for large networks, 192.168.1.0 for smaller networks).
+> 
+> These addresses are used within private networks and cannot be routed on the public Internet.
+
+Role of NAT/NAPT:
+> A Network Address Translation (NAT) or Network Address Port Translation (NAPT) router maps private IP addresses to a single public IP address provided by an ISP.
+> 
+> Most small office/home office (SOHO) routers support NAPT.
+
+Functionality:
+> Private IP addresses are blocked by ISP firewalls but can communicate freely within a private network behind a NAT/NAPT router.
+> 
+> Outgoing datagrams from private hosts use the public IP address as the source address when accessing the Internet.
+
+Address Range Examples:
+> Large Networks: 10.0.0.0 can accommodate up to 16 million hosts.
+> 
+> Small Networks: 192.168.1.0 can support up to 254 interfaces.
+
+Benefit:
+> Proper use of private IP addresses with NAT/NAPT significantly alleviates IPv4 address shortages.
+
+## 10.9.5 Classless Inter-Domain Routing
+
+> Due to the shortage of Class A and B IP addresses, most organizations are allocated the use of multiple Class C IP addresses. The result is the routing table size is bloated by unnecessary entries that slow down the routers. 
+.
+> Classless Inter-Domain Routing (CIDR) [6] eliminates the class limitation resulting from the network ID. The subnet part of the IP address can be of arbitrary length, and the CIDR address format is of the form a.b.c.d/x, where x is the number of bits in the subnet part of the IP address or the IP address prefix. 
+>
+> The subnet mask is another representation for specifying the number of bits in the subnet part of the IP address or the IP address prefix. A subnet mask contains all 1’s in the subnet portion and all 0’s in host part.
 
 
 
