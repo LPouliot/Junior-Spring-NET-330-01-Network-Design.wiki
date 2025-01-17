@@ -299,23 +299,9 @@ The time to live | The allowed maximum number of remaining hops, decremented at
 Table 10.6
 * The Value in the Protocol Field That Identifies the Transport Layer Protocol
 
-<!--StartFragment-->
-The upper layer protocol | Used in the payload of the IP datagram, e.g., TCP has a value of 6 as shown in Table 10.6 .Table 10.6The Value in the Protocol Field That Identifies the Transport Layer ProtocolProtocolDecimalHexTCP060x06UDP170x11SCTP1320x84ICMP010x01IGMP020x02L2TP1150x73OSPF890x59ESP500x32AH510x33 | Protocol | Decimal | Hex | TCP | 06 | 0x06 | UDP | 17 | 0x11 | SCTP | 132 | 0x84 | ICMP | 01 | 0x01 | IGMP | 02 | 0x02 | L2TP | 115 | 0x73 | OSPF | 89 | 0x59 | ESP | 50 | 0x32 | AH | 51 | 0x33
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Protocol | Decimal | Hex
-TCP | 06 | 0x06
-UDP | 17 | 0x11
-SCTP | 132 | 0x84
-ICMP | 01 | 0x01
-IGMP | 02 | 0x02
-L2TP | 115 | 0x73
-OSPF | 89 | 0x59
-ESP | 50 | 0x32
-AH | 51 | 0x33
-The header checksum | Performs error checking on the header.
-The options | Follows the source and destination addresses . The options can be used for source route, i.e., specifying the IP address of each hop, and route record, i.e., recording the IP address of each hop. They are rarely used for security reasons.
+![image](https://github.com/user-attachments/assets/bd0f6b41-a457-401a-b44a-9cda529a8f4d)
 
-<!--EndFragment-->
+![image](https://github.com/user-attachments/assets/bb943228-f62f-4d87-9a39-97ce9c675253)
 
 > Used in the payload of the IP datagram, e.g., TCP has a value of 6 as shown in Table 10.6 .
 
@@ -323,82 +309,53 @@ The options | Follows the source and destination addresses . The options ca
 
 The following packet is sent from 192.168.1.20 to the broadcast address 255.255.255.255:
 
+`- Ipv4: Src = 192.168.1.20, Dest = 255.255.255.255, Next Protocol = UDP, Packet ID = 52540, Total IP Length = 137
+`
+`- Versions: IPv4, Internet Protocol; Header Length = 20`
+
+`Version:  (0100....) IPv4, Internet Protocol`
+
+`HeaderLength: (....0101) 20 bytes (0x5)`
+
+`- DifferentiatedServicesField: DSCP: 0, ECN: 0`
+
+`DSCP: (000000..) Differentiated services codepoint 0`
+
+`ECT: (......0.) ECN-Capable Transport not set`
+
+`CE:  (.......0) ECN-CE not set`
+
+`TotalLength: 137 (0x89)`
+
+`Identification: 52540 (0xCD3C)`
+
+`- FragmentFlags: 0 (0x0)`
+
+`Reserved: (0...............)`
+
+`DF:  (.0..............) Fragment if necessary`
+
+`MF:  (..0.............) This is the last fragment`
+
+`Offset:  (...0000000000000) 0`
+
+`TimeToLive: 64 (0x40)`
+
+`NextProtocol: UDP, 17(0x11)`
+
+`Checksum: 28011 (0x6D6B)`
+
+`SourceAddress: 192.168.1.20`
+
+`DestinationAddress: 255.255.255.255`
 
 
 
 
-The upper layer protocol
 
-Used in the payload of the IP datagram, e.g., TCP has a value of 6 as shown in [Table 10.6 ](https://learning-oreilly-com.cobalt.champlain.edu/library/view/introduction-to-computer/9781466572133/K16578_C010.xhtml#_idTextAnchor476).
 
-Table 10.6
 
-The Value in the Protocol Field That Identifies the Transport Layer Protocol
 
-Protocol
 
-Decimal
 
-Hex
 
-TCP
-
-06
-
-0x06
-
-UDP
-
-17
-
-0x11
-
-SCTP
-
-132
-
-0x84
-
-ICMP
-
-01
-
-0x01
-
-IGMP
-
-02
-
-0x02
-
-L2TP
-
-115
-
-0x73
-
-OSPF
-
-89
-
-0x59
-
-ESP
-
-50
-
-0x32
-
-AH
-
-51
-
-0x33
-
-The header checksum
-
-Performs error checking on the header.
-
-The options
-
-Follows the source and destination addresses . The options can be used for source route, i.e., specifying the IP address of each hop, and route record, i.e., recording the IP address of each hop. They are rarely used for security reasons.
