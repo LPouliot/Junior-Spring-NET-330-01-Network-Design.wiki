@@ -69,6 +69,8 @@ Use of the network layer:
 ![image](https://github.com/user-attachments/assets/d59b484f-9e1e-43ab-8564-cf12becf2a91)
 
 
+## 10.1.2 Network Layer Functions
+
 
 
 
