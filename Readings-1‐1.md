@@ -188,7 +188,7 @@ AIP datagram network.
 
 ## Example 10.2: The IP Address Prefix Employed in a Routing/Forwarding Table
 
-Table 10.1:
+### Table 10.1:
 * The Destination IP Address Range and Corresponding Router Interface for Forwarding
 
 <!--StartFragment-->
@@ -209,4 +209,121 @@ through |   | 2
 otherwise |   | 3
 
 <!--EndFragment-->
+
+> Table 10.1 illustrates a simple example of the IP address prefix present in a forwarding table. As indicated, the table lists the destination IP address range-vs.-router interface. So, if the destination IP address range falls between the first address line and the second, the datagram is routed/forwarded to router interface 0.
+>
+> The router interface for the remaining destination address ranges is handled in a similar manner. For destination IP addresses that do not belong to the first 3 ranges, the default route is interface 3. A router follows the order of the entries and the default route is the last entry that forwards the datagrams containing the unspecified destination IP address in the previous entries. 
+>
+> The section IP address in Table 10.1 (here it's the sections without the numbers) is the IP address prefix and the routing/forwarding decision is based on this prefix
+
+
+Table 10.2
+* A Prefix-vs.-Router Interface Example
+
+<!--StartFragment-->
+IP address prefix for router interface | Router interface
+-- | --
+11001000 11010111 0000 | 0
+11001000 11010111 00001000 | 1
+11001000 11010111 0001 | 2
+otherwise | 3
+
+<!--EndFragment-->
+
+> Table 10.2 illustrates the destination IP address prefix, which is the important part of the IP address that is actually compared by a router. To configure a router, one may simply choose to set the routing table directly by specifying the prefix for each router interface. This is a simple task for a small network and it is referred to as static route configuration.
+
+## Example 10.3: The IP Address Prefix in Decimal Representation for Each Router Interface
+
+Table 10.3
+* The IP Address Prefix in Decimal Representation for Each Router Interface
+
+<!--StartFragment-->
+IP address prefix for router interface | Router interface
+-- | --
+200.215.0 | 0
+200.215.8 | 1
+200.215.16 | 2
+otherwise | 3
+
+<!--EndFragment-->
+
+> The IP address prefix in decimal representation for each router interface is shown in Table 10.3.
+>
+> Each byte of the binary form of an IP address is converted to decimal. Given the destination IP address prefix of 200.215.x.x and the use of Table 10.3, the router uses the longest prefix entry for the router interface in the routing table as a match against the incoming destination IP address to determine the output interface.
+>
+> As a result, the destination IP address: 200.215.8.193 (11001000 11010111 00001000 10100001) is routed to interface 1 because there is a match through the first 24 bits. The destination IP address: 200.215.0.204 (11001000 11010111 00000000 10101010) is routed to interface 0 because there is a match through the first 20 bits.
+
+
+Table 10.4
+* The IP Address Prefix in the Representation Containing Its Number of Bits for Each Router Interface
+
+<!--StartFragment-->
+IP address prefix for router interface | Router interface
+-- | --
+200.215.0/20 | 0
+200.215.8/20 | 1
+200.215.16/24 | 2
+otherwise | 3
+
+<!--EndFragment-->
+
+> In order to clearly specify the length of an IP address prefix, the number of bits in this prefix must be included in the table as shown in Table 10.4.
+
+***
+***
+
+The IPv4 datagram format.
+
+![image](https://github.com/user-attachments/assets/6027b3ee-b923-4c83-96df-5d89a0ba6f80)
+
+> The Internet Protocol version 4 (IPv4) datagram format is outlined in Figure 10.6 [3]. The length of the IP header is a multiple of 32 bits and, in the absence of options, an IP header is typically 20 bytes in length.
+
+Table 10.5
+* A Description of Each IP Header Field
+
+<!--StartFragment-->
+IP header field | Description
+-- | --
+The IP protocol version number | It is 4 bits long and 0100 for IPv “4.”
+The 4-bit header length | Specifies the number of 32-bit words in the header.
+8-bit type of service | As an example, voice over IP in order to prioritize traffic.
+The datagram length in the number of bytes | Includes header and data and comprises the remaining 16 bits.
+The ID and Flag fields | Used to identify and control fragments.
+The fragment offset | Used for fragmentation/reassembly.
+The time to live | The allowed maximum number of remaining hops, decremented at each router.
+
+<!--EndFragment-->
+
+> The header fields and their use are listed in Table 10.5.
+
+Table 10.6
+* The Value in the Protocol Field That Identifies the Transport Layer Protocol
+
+<!--StartFragment-->
+ProtocolProtocolDecimalHexTCP060x06UDP170x11SCTP1320x84ICMP010x01IGMP020x02L2TP1150x73OSPF890x59ESP500x32AH510x33 | Protocol | Decimal | Hex | TCP | 06 | 0x06 | UDP | 17 | 0x11 | SCTP | 132 | 0x84 | ICMP | 01 | 0x01 | IGMP | 02 | 0x02 | L2TP | 115 | 0x73 | OSPF | 89 | 0x59 | ESP | 50 | 0x32 | AH | 51 | 0x33
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Protocol | Decimal | Hex
+TCP | 06 | 0x06
+UDP | 17 | 0x11
+SCTP | 132 | 0x84
+ICMP | 01 | 0x01
+IGMP | 02 | 0x02
+L2TP | 115 | 0x73
+OSPF | 89 | 0x59
+ESP | 50 | 0x32
+AH | 51 | 0x33
+The header checksum | Performs error checking on the header.
+The options | Follows the source and destination addresses . The options can be used for source route, i.e., specifying the IP address of each hop, and route record, i.e., recording the IP address of each hop. They are rarely used for security reasons.
+
+<!--EndFragment-->
+
+> Used in the payload of the IP datagram, e.g., TCP has a value of 6 as shown in Table 10.6 .
+
+## Example 10.4: The IP Datagram Format
+
+The following packet is sent from 192.168.1.20 to the broadcast address 255.255.255.255:
+
+
+
+
 
