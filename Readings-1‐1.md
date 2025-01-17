@@ -81,7 +81,7 @@ Datagram Routing in the Internet:
 Role of Hosts and Routers:
 >
 > Network layer protocols are implemented in both hosts and routers.
-> Client OS (e.x., Windows XP/7) supports one NIC without routing/forwarding capabilities.
+> Client OS (e.x., Windows XP/7) supports one NIC (network interface card) without routing/forwarding capabilities.
 >
 > Server OS (e.x., Windows Server 2008) can be configured to route/forward between multiple NICs.
 
@@ -97,15 +97,84 @@ Routing and Forwarding:
 > This process is akin to travelers planning trips and switching flights at airports.
 
 Network Layer Services:
-> Provides both connectionless (e.g., IP over Ethernet) and connection-oriented (e.g., ATM virtual circuits) services.
+> Provides both connectionless (e.x., IP over Ethernet) and connection-oriented (e.x., ATM virtual circuits) services.
 >
-> ATM is used for Internet backbone connections and as leased circuits for ISP access links between subscriber and provider edge routers.
+> ATM (Asynchronous Transfer Mode - high-speed networking technology designed to transmit data efficiently. Asynchronous Transfer Mode transmits data in fixed-size packets called cells, each 53 bytes long (5 bytes for the header and 48 bytes for the payload)) is used for Internet backbone connections and as leased circuits for ISP access links between subscriber and provider edge routers.
+
+## 10.2 Connection-Oriented Networks
+
+Virtual Circuit Characteristics:
+> Mimics telephone circuits by establishing a dedicated path from source to destination.
+>
+> Requires call setup and teardown before data transmission.
+>
+> Packets are always received in order and carry a Virtual Circuit Identifier (VCI) instead of a destination IP.
+>
+> Routers/switches along the path maintain state information for each connection.
+>
+> Resources like bandwidth and buffers are allocated for prioritized traffic.
+
+Virtual Circuit Types and Setup:
+>Links source and destination interfaces using VCIs, with one unique number for each link.
+
+Forwarding tables for VCs are established through:
+> Permanent Virtual Circuits (PVCs): Used for leased corporate connections.
+>
+> Switched Virtual Circuits (SVCs): Use signaling schemes for call setup.
+>
+> Multiprotocol Label Switching (MPLS) is commonly used for circuit switching due to its efficiency.
+
+VCI Management and Virtual Paths:
+> VCIs can change at each link/hop, managed by forwarding tables (analogous to changing flight numbers during a journey).
+>
+> Multiple VCs between the same starting and ending switches can be grouped into a Virtual Path (VP), identified by a Virtual Path Identifier (VPI).
+
+## Example 10.1: ATM Switch Operations in Forwarding Cells from Input Port to Output Port
+
+ATM switch operation using VPI/VCI in the cell header.
+
+![image](https://github.com/user-attachments/assets/1d9e2038-ad8d-4f49-a16a-6a79500b802e)
+
+ATM Switch Operation:
+> Each ATM switch uses cell switching tables for input and output ports.
+>
+> Tables can be configured for Permanent Virtual Circuits (PVCs) by operators or for Switched Virtual Circuits (SVCs) via signaling schemes.
+
+Cell Routing and Translation:
+> Example: A cell with VPI/VCI = 2/4 at input port 7 is routed to output port 5, where the VPI/VCI is modified to 6/4 for the next switch.
+>
+> Multicast routing is possible; e.g., a VPI/VCI of 1/3 could route to multiple output ports (2, 5, and 6).
+>
+> VCs with the same starting and ending switches can be grouped into virtual paths (VPs) to simplify management.
+>
+> VPIs may be unified for similar routes, while differing VPIs are assigned distinct paths.
+
+Analogy with Airport Operations:
+> Input and output ports correspond to incoming and outgoing gates.
+>
+> VPI/VCI values correspond to flight numbers, and switching tables are compareble to flight information displays.
+
+Signal scheme for SVC: the edge routers handle the call setup procedure.
+
+![image](https://github.com/user-attachments/assets/7f813a35-54fa-413a-9986-e7693116a3dd)
 
 
+SVC Signaling Scheme:
+> Involves setup, maintenance, and teardown phases.
+>
+> Datagrams are guaranteed to arrive in order.
+>
+> Used in ATM, frame relay, and the Internet backbone.
 
+Connection Setup in SVCs:
+> Signaling packets traverse intermediate switches, which check for QoS compliance and destination reachability based on ATM addresses.
+>
+> If an intermediate switch fails either check, it sends a rejection packet back to the source.
+>
+> If all checks are satisfied, the destination sends an acceptance message back through the path, establishing routing table entries.
 
-
-
+Data Flow:
+> Once the connection is established, cells flow from the source (left edge router) to the destination (right edge router) over the SVC.
 
 
 
