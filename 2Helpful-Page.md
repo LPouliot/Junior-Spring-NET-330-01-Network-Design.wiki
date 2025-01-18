@@ -49,6 +49,10 @@ And so on...
 
 ***
 
+## [254 decimal to binary conversion](https://www.rapidtables.com/convert/number/decimal-to-binary.html?x=254)
+
+***
+
 ## [Cisco 1841 router reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
 
 ## Break Key In PuTTY
