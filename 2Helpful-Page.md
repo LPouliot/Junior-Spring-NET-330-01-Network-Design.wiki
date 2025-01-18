@@ -51,8 +51,6 @@ And so on...
 
 ## [254 decimal to binary conversion](https://www.rapidtables.com/convert/number/decimal-to-binary.html?x=254) Can convert the other way too
 
-## [Binary add Binary Calculator](https://www.calculator.net/binary-calculator.html) Can help with finding subnets and host IDs (gotta add one set at a time) 
-
 ***
 
 ## Determining the Subnet(Net) ID and Host ID
