@@ -8,6 +8,8 @@
 
 ## [Canvas](https://champlain.instructure.com/courses/2409362)
 
+## [Helpful Page]()
+
 ***
 
 ## Text(s) and Technology Requirements
