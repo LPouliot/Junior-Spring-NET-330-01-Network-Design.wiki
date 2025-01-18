@@ -75,6 +75,8 @@ IP address: 10.0.0.55 and Subnet Mask:255.255.255.0
 
 Therefore: Subnet ID: 10.0.0.0 and Host ID:55
 
+## [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html)
+
 ***
 
 ## [Cisco 1841 router reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
