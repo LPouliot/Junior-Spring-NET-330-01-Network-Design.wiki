@@ -75,7 +75,11 @@ IP address: 10.0.0.55 and Subnet Mask:255.255.255.0
 
 Therefore: Subnet ID: 10.0.0.0 and Host ID:55
 
-## [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html)
+*** 
+
+## [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html) Eh- confusing 
+
+##[IP Calculator](https://jodies.de/ipcalc) Shows the binary
 
 ***
 
