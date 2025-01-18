@@ -53,6 +53,30 @@ And so on...
 
 ***
 
+## Determining the Subnet(Net) ID and Host ID
+
+First, we need to convert the IP address and subnet mask to binary. The following figure shows a binary representation of 192.168.1.50 with a subnet mask of 255.255.255.0:
+
+![image](https://github.com/user-attachments/assets/de82e87a-5222-4d68-8d3d-ebc7c080ee7b)
+
+Next, we perform a bitwise AND operation between the IP address and the subnet mask:
+
+![image](https://github.com/user-attachments/assets/3d35cbc2-e787-4ae7-a0b2-c74e82b969ac)
+
+Therefore, the resulting binary number is the subnet ID (11000000.10101000.00000001.00000000), which we need to convert back to decimal form. 
+
+Thus 192.168.1.0 is the subnet ID and the remaining bits in the IP address (00110010) are the host ID, which we also need to convert back to decimal form: Host ID: 50. Therefore, the IP address 192.168.1.50 belongs to the network 192.168.1.0 with a host ID of 50.
+
+EXAMPLE:
+
+IP address: 10.0.0.55 and Subnet Mask:255.255.255.0
+
+![image](https://github.com/user-attachments/assets/59365562-a77f-4f7f-ac4f-544c9bd967e8)
+
+Therefore: Subnet ID: 10.0.0.0 and Host ID:55
+
+***
+
 ## [Cisco 1841 router reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
 
 ## Break Key In PuTTY
