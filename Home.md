@@ -8,7 +8,7 @@
 
 ## [Canvas](https://champlain.instructure.com/courses/2409362)
 
-## [Helpful Page]()
+## [Helpful Page](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/2Helpful-Page)
 
 ***
 
