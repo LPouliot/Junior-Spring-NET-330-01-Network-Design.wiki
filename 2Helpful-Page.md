@@ -49,7 +49,7 @@ And so on...
 
 ***
 
-## [254 decimal to binary conversion](https://www.rapidtables.com/convert/number/decimal-to-binary.html?x=254)
+## [254 decimal to binary conversion](https://www.rapidtables.com/convert/number/decimal-to-binary.html?x=254) Can convert the other way too
 
 ## [Binary add Binary Calculator](https://www.calculator.net/binary-calculator.html) Can help with finding subnets and host IDs (gotta add one set at a time) 
 
@@ -81,7 +81,7 @@ Therefore: Subnet ID: 10.0.0.0 and Host ID:55
 
 ## [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html) Eh- confusing 
 
-##[IP Calculator](https://jodies.de/ipcalc) Shows the binary
+## [IP Calculator](https://jodies.de/ipcalc) Shows the binary 
 
 ***
 
