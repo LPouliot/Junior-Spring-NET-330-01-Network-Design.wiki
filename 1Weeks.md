@@ -22,7 +22,7 @@
 
 [Readings]()
 
-[Lab 2-1]()
+[Lab 2-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-2%E2%80%901)
 
 [Assignment]()
 
