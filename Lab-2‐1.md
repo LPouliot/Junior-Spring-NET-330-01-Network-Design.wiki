@@ -39,12 +39,24 @@ Once your address design is approved, start configuring the network as started i
 ### Configure Edge Switches:
 * Add vlans to the vlan database
 * * 100 and 110 to all
+
+![image](https://github.com/user-attachments/assets/2807486a-ed55-48af-b0fe-dca790e05058)
+
 * * 130 (Lab1) in East-02 switch only
+
+![image](https://github.com/user-attachments/assets/f448257c-e62d-43fc-94d1-19b22d79a7e5)
+
 * * 140 (Lab2) in West-02 switch only
+
+![image](https://github.com/user-attachments/assets/00dd9e6a-b9b8-4e5a-b65c-d021a75c3cb1)
+
 * All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
 * All edge switches assigned VLAN 110 (Student) on ports 13-20
 * East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
 * West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+
+
+
 
 ### Useful Commands:
 * (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
