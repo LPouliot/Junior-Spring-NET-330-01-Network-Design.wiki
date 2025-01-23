@@ -76,7 +76,7 @@ Once your address design is approved, start configuring the network as started i
 * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
 
 PC FacStaff 01:
-> 10.22.11.1
+> 10.22.11.2
 >
 > 255.255.255.0
 >
@@ -84,7 +84,7 @@ PC FacStaff 01:
 
 
 PC FacStaff 02:
-> 10.22.11.2
+> 10.22.11.3
 >
 > 255.255.255.0
 >
@@ -92,35 +92,41 @@ PC FacStaff 02:
 
 
 PC FacStaff 03:
-> 10.22.11.3
+> 10.22.11.4
 >
 > 255.255.255.0
 >
 > Eth port 4
 
 PC FacStaff 04:
-> 10.22.11.4
+> 10.22.11.5
 >
 > 255.255.255.0
 >
 > Eth port 5
 
 PC FacStaff 05:
-> 10.22.11.5
->
-> 255.255.255.0
->
-> Eth port 4
-
-PC FacStaff 06:
 > 10.22.11.6
 >
 > 255.255.255.0
 >
 > Eth port 4
 
-* Assign Student PC's IP's from VLAN 110
+PC FacStaff 06:
+> 10.22.11.7
+>
+> 255.255.255.0
+>
+> Eth port 4
 
+* Assign Student Laptops's IP's from VLAN 110
+
+Student 01:
+> 10.22.12.2
+>
+> 255.255.255.192
+>
+> Eth port 13
 
 
 * Assign Lab PC's appropriate IP's
