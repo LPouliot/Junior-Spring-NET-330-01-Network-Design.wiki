@@ -10,7 +10,7 @@ For this lab, your assigned network is:
 
 Complete the following table
 
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 VLAN | VLAN_NAME | Hosts Needed | Network Address | Netmask | Router Address | CIDR
 -- | -- | -- | -- | -- | -- | --
 200 | StuWireless | 900 | 10.22.0.0 | 255.255.252.0 | 10.22.0.1 | /22
