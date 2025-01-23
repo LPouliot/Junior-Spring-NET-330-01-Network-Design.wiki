@@ -10,7 +10,7 @@
 
 [Lab 1-3](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-1%E2%80%903)
 
-[Assignment 1-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901)
+[Assignment](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901)
 
 [Week 1 Stuff I should have known before Ginter made me do the lab](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Ginter-1%E2%80%901)
 
@@ -18,7 +18,13 @@
 ***
 ## Week 2:
 
+[Notes]()
 
+[Readings]()
+
+[Lab 2-1]()
+
+[Assignment]()
 
 ***
 ## Week 3:
