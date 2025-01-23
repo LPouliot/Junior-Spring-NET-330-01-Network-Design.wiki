@@ -50,12 +50,21 @@ Once your address design is approved, start configuring the network as started i
 
 ![image](https://github.com/user-attachments/assets/00dd9e6a-b9b8-4e5a-b65c-d021a75c3cb1)
 
-* All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
-* All edge switches assigned VLAN 110 (Student) on ports 13-20
-* East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
-* West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+* All edge switches assigned VLAN 100 (FacStaff) on ports **4-12 **
 
+![image](https://github.com/user-attachments/assets/7d727a8c-6ecf-49fe-8596-3ee82370e465)
 
+* All edge switches assigned VLAN 110 (Student) on ports **13-20**
+
+![image](https://github.com/user-attachments/assets/10db0b88-aa97-42e8-9ac3-4f2e4c7e7956)
+
+* East-Edge-02 assigned VLAN 130 (Lab1) on ports **21-24**
+
+![image](https://github.com/user-attachments/assets/f0a316b8-91c9-4bf6-b463-277d845a9866)
+
+* West-Edge-02 assigned VLAN 140 (Lab2) on ports **21-24**
+
+![image](https://github.com/user-attachments/assets/3ecc58a3-734f-4598-8854-a49e5732c625)
 
 
 ### Useful Commands:
@@ -65,8 +74,24 @@ Once your address design is approved, start configuring the network as started i
 
 ### Configure End User Devices:
 * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
+
+
+PC 01:
+> 10.22.11.1
+>
+> 255.255.255.0
+>
+> Eth port 4
+
+![image](https://github.com/user-attachments/assets/50b69886-22ac-4fcf-9630-8fd15d01e611)
+
+
 * Assign Student PC's IP's from VLAN 110
+
+
 * Assign Lab PC's appropriate IP's
+
+
 
 ### Connect Devices to Edge Switch:
 * Connect devices with Copper to appropriate ports
