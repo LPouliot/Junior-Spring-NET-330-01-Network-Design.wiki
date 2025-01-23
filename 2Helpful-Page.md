@@ -9,7 +9,7 @@ Your router IP is your identification number for whatever device is connected to
 ***
 Look at the New Subnet Increment (which is used to find the next Network Address) and The Examples!
 
-![image](https://github.com/user-attachments/assets/74f3f57f-a87c-4160-a1ca-66a29c2be077)
+![image](https://github.com/user-attachments/assets/580b49ee-5143-48a7-a6d2-45dda53b58d1)
 
 
 ***
