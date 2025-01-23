@@ -75,16 +75,35 @@ Once your address design is approved, start configuring the network as started i
 ### Configure End User Devices:
 * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
 
-
-PC 01:
+PC FacStaff 01:
 > 10.22.11.1
 >
 > 255.255.255.0
 >
 > Eth port 4
 
-![image](https://github.com/user-attachments/assets/50b69886-22ac-4fcf-9630-8fd15d01e611)
 
+PC FacStaff 03:
+> 10.22.11.2
+>
+> 255.255.255.0
+>
+> Eth port 4
+
+
+PC FacStaff 05:
+> 10.22.11.3
+>
+> 255.255.255.0
+>
+> Eth port 4
+
+PC FacStaff 06:
+> 10.22.11.4
+>
+> 255.255.255.0
+>
+> Eth port 4
 
 * Assign Student PC's IP's from VLAN 110
 
