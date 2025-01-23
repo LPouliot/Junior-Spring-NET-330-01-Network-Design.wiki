@@ -117,7 +117,7 @@ PC FacStaff 06:
 >
 > 255.255.255.0
 >
-> Eth port 5
+> Eth port 4
 
 * Assign Student PC's IP's from VLAN 110
 
