@@ -83,7 +83,7 @@ PC FacStaff 01:
 > Eth port 4
 
 
-PC FacStaff 03:
+PC FacStaff 02:
 > 10.22.11.2
 >
 > 255.255.255.0
@@ -91,21 +91,36 @@ PC FacStaff 03:
 > Eth port 4
 
 
-PC FacStaff 05:
+PC FacStaff 03:
 > 10.22.11.3
 >
 > 255.255.255.0
 >
 > Eth port 4
 
-PC FacStaff 06:
+PC FacStaff 04:
 > 10.22.11.4
 >
 > 255.255.255.0
 >
 > Eth port 4
 
+PC FacStaff 05:
+> 10.22.11.5
+>
+> 255.255.255.0
+>
+> Eth port 4
+
+PC FacStaff 06:
+> 10.22.11.6
+>
+> 255.255.255.0
+>
+> Eth port 4
+
 * Assign Student PC's IP's from VLAN 110
+
 
 
 * Assign Lab PC's appropriate IP's
