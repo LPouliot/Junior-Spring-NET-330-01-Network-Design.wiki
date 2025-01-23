@@ -128,6 +128,40 @@ Student 01:
 >
 > Eth port 13
 
+Student 02:
+> 10.22.12.3
+>
+> 255.255.255.192
+>
+> Eth port 14
+
+Student 03:
+> 10.22.12.4
+>
+> 255.255.255.192
+>
+> Eth port 13
+
+Student 04:
+> 10.22.12.5
+>
+> 255.255.255.192
+>
+> Eth port 14
+
+Student 05:
+> 10.22.12.6
+>
+> 255.255.255.192
+>
+> Eth port 13
+
+Student 06:
+> 10.22.12.7
+>
+> 255.255.255.192
+>
+> Eth port 13
 
 * Assign Lab PC's appropriate IP's
 
