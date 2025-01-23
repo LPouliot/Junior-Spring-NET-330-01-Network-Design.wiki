@@ -10,19 +10,18 @@ For this lab, your assigned network is:
 
 Complete the following table
 
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+VLAN | VLAN_NAME | Hosts Needed | Network Address | Netmask | Router Address | CIDR
+-- | -- | -- | -- | -- | -- | --
+200 | StuWireless | 900 | 10.22.0.0 | 255.255.252.0 | 10.22.0.1 | /22
+210 | FSWireless | 650 | 10.22.4.0 | 255.255.252.0 | 10.22.4.1 | /22
+110 | Student | 450 | 10.22.8.0 | 255.255.255.0 | 10.22.8.1 | /24
+1 | Management | 250 | 10.22.9.0 | 255.255.255.0 | 10.22.9.1 | /24
+100 | FacStaff | 200 | 10.22.10.0 | 255.255.255.0 | 10.22.10.1 | /24
+130 | StuLab1 | 35 | 10.22.11.0 | 255.255.255.192 | 10.22.11.1 | /26
+140 | StuLab2 | 35 | 10.22.11.64 | 255.255.255.192 | 10.22.11.1 | /26
 
-<!--StartFragment-->
-VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address
--- | -- | -- | -- | -- | --
-1 | Management | 250 |   |   |  
-100 | FacStaff | 200 |   |   |  
-110 | Student | 450 |   |   |  
-130 | StuLab1 | 35 |   |   |  
-140 | StuLab2 | 35 |   |   |  
-200 | StuWireless | 900 |   |   |  
-210 | FSWireless | 650 |   |   |  
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
+<!--EndFragment-->
 
 
 Get approval from the instructor before moving on
