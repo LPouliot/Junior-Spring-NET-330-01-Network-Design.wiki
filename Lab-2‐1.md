@@ -129,35 +129,35 @@ Student 01:
 > Eth port 13
 
 Student 02:
-> 
+> 10.22.8.3
 >
 > 255.255.255.0
 >
 > Eth port 14
 
 Student 03:
-> 
+> 10.22.8.4
 >
 > 255.255.255.0
 >
 > Eth port 13
 
 Student 04:
-> 
+> 10.22.8.5
 >
 > 255.255.255.0
 >
 > Eth port 14
 
 Student 05:
-> 
+> 10.22.8.6
 >
 > 255.255.255.0
 >
 > Eth port 13
 
 Student 06:
-> 
+> 10.22.8.7
 >
 > 255.255.255.0
 >
@@ -165,6 +165,26 @@ Student 06:
 
 * Assign Lab PC's appropriate IP's
 
+Lab1 01:
+> 10.22.12.2
+>
+> 255.255.255.192
+>
+> Eth port 21
+
+Lab1 02:
+> 10.22.12.3
+>
+> 255.255.255.192
+>
+> Eth port 22
+
+Lab2 01:
+> 10.22.12.66
+>
+> 255.255.255.192
+>
+> Eth port 21
 
 
 ### Connect Devices to Edge Switch:
