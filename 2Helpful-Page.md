@@ -1,3 +1,14 @@
+## Netmask 
+A Netmask is a 32-bit "mask" used to divide an IP address into subnets and specify the network's available hosts. In a netmask, two bits are always automatically assigned. For example, in 255.255. 225.0, "0" is the assigned network address.
+
+***
+
+## Router Address
+Your router IP is your identification number for whatever device is connected to your network
+
+
+***
+
 ## CIDR Table
 
 <!--StartFragment-->
