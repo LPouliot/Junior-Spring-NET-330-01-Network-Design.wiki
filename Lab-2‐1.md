@@ -213,13 +213,15 @@ Lab2 01:
 * Configure FastEthernet 0/1 as trunk port for the appropriate vlans
 
 
-
 ## Connect Edge Switches to Core
 
 ### Create Cross-over cable connection between edge switch and core switch trunk ports
 
+(Make sure the connected switches have trunks too, not just to the edge ones)
+
 ### **Verification: You should now be able to ping between two systems on the same VLAN on different switches**
 
+![image](https://github.com/user-attachments/assets/89a8914f-0d6b-4b7e-a9d7-f5f473f38475)
 
 ## Enable Routing
 * The Core Switches are multi-layer and can route
