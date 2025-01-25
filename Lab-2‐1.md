@@ -236,8 +236,20 @@ Lab2 01:
 * (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
 * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 
+> VLAN 100
+![image](https://github.com/user-attachments/assets/a75bc322-384d-46dd-8f0a-fdc2f85923cf)
+
+> VLAN 110
+![image](https://github.com/user-attachments/assets/21a1f6b3-4137-433b-8f7d-256dc6c599e2)
+
+> VLAN 130
+![image](https://github.com/user-attachments/assets/b7e79942-924e-4c0a-93c0-4b254f06f472)
+
+> VLAN 140 
+![image](https://github.com/user-attachments/assets/5a11c1af-cbd2-4aa8-a8a4-e554221ed06e)
 
 ### **Verification: You should now be able to ping between two systems on different VLANs in EAST**
+
 
 
 ## Configure East-West Trunk
