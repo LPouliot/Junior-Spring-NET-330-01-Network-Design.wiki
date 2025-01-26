@@ -258,6 +258,8 @@ Lab2 01:
 
 ### Copper "cross-over" connector to connect those trunk ports
 
+![image](https://github.com/user-attachments/assets/72c359d0-f56b-46b3-8171-422b70215472)
+
 **Verification: You should be able to ping between all devices!**
 
 ## LAB Submission: Working Packet Tracer File
