@@ -292,4 +292,6 @@ Lab2 01:
 
 **Verification: You should be able to ping between all devices!**
 
+![image](https://github.com/user-attachments/assets/b829e895-4669-4037-9202-f04aa470a636)
+
 ## LAB Submission: Working Packet Tracer File
