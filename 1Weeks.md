@@ -16,7 +16,7 @@
 
 
 ***
-## Week 2:
+## Week 2: VLSM
 
 [Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-2%E2%80%901)
 
@@ -27,7 +27,7 @@
 [Assignment]()
 
 ***
-## Week 3:
+## Week 3: Enterprise DHCP
 
 
 
