@@ -35,7 +35,7 @@
 
 [Lab 3-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-03%E2%80%901)
 
-[Lab 3-2]()
+[Lab 3-2](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-03%E2%80%902)
 
 [Lab 3-3]()
 
