@@ -29,6 +29,17 @@
 ***
 ## Week 3: Enterprise DHCP
 
+[Notes]()
+
+[Readings]()
+
+[Lab 3-1]()
+
+[Lab 3-2]()
+
+[Lab 3-3]()
+
+[Assignment]()
 
 
 ***
