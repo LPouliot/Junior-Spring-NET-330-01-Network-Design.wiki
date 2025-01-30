@@ -37,6 +37,8 @@
 
 [Assignment](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-03%E2%80%901)
 
+[Quiz-Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Quiz%E2%80%9001)
+
 
 ***
 ## Week 4:
