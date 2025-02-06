@@ -41,9 +41,13 @@
 
 
 ***
-## Week 4:
+## Week 4: Hierarchical Internetworking Model
 
+[Notes]()
 
+[Lab 4-1]()
+
+[Assignment]()
 
 ***
 ## Week 5:
