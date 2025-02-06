@@ -124,11 +124,9 @@ https://www.ibm.com/docs/en/i/7.4?topic=concepts-leases
 
 ### 10: Post address translation is a ___ translation between IP Ranges
 
-Network Address
+many-to-one
 
-Port address translation (PAT) is a type of network address translation (NAT) that maps a network's private internal IPv4 addresses to a single public IP address. NAT is a process that routers use to translate internal, nonregistered IP addresses to external, registered IP addresses
-
-https://www.techtarget.com/searchnetworking/definition/Port-Address-Translation-PAT#:~:text=Port%20address%20translation%20(PAT)%20is,to%20external%2C%20registered%20IP%20addresses. 
+https://docs.google.com/presentation/d/1V3OKgvqRiokq8HNZvm4azyX_4_t-VdH_zT0yY4mdHKA/edit?pli=1#slide=id.g15d935cfb6a_2_153 
 
 ***
 
