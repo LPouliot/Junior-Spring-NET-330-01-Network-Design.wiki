@@ -40,9 +40,7 @@ An access layer, Provides network access to end devices and enforces access cont
 * Wireless AP’s and Switches
 * Access VLANs (Layer 2)
 
-https://docs.google.com/presentation/d/1Y0PnwOEnarzoHEcvyBMmQyHFKZ2EOiV0/edit#slide=id.p1
-
-https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
+https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-04%E2%80%901
 
 ***
 
@@ -76,9 +74,7 @@ An access layer, Provides network access to end devices and enforces access cont
 * Access VLANs (Layer 2)
 
 
-https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
-
-https://docs.google.com/presentation/d/1Y0PnwOEnarzoHEcvyBMmQyHFKZ2EOiV0/edit#slide=id.p1
+https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-04%E2%80%901
 
 ***
 
