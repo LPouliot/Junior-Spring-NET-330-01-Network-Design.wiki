@@ -43,7 +43,7 @@
 ***
 ## Week 4: Hierarchical Internetworking Model
 
-[Notes]()
+[Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-04%E2%80%901)
 
 [Lab 4-1]()
 
