@@ -2,29 +2,99 @@
 
 ## These questions are made for you to think (Provide References of what is used!)
 
+***
+
 ### 1: What are the security risks involved with DHCP:
+
+DHCP Spoofing Attack:
+* This is when an attacker may use a rouge DHCP server to gain further access to the network or certain hosts by configuring IP addresses and the default gateway for client machines. Then the attacker can force all of the traffic that is outbound from the local subnet to the attacker's machine. This group or individual can then read all of the outbound traffic, even on a switched network with traffic sniffing. 
+
+Denial of Service (DoS) Attack with Rogue DHCP:
+* This type of attack will prevent clients that depend on DHCP from obtaining or renewing their configurations to join the network. The attacker will have the rouge DHCP respond to every DHCPDISCOVER packet broadcast but not supply any DHCPACK to the resulting DHCPREQUEST from the client. Since the rouge server isn't handing out any valid configurations, it doesn't need to go through the table to ensure the address isn't already taken, which means it will be the first to answer every time. As a result, all of the slots fill up quickly and there are none left for actual clients to ask for. 
+
+DHCP relay attacks:
+* DHCP relay attacks exploit the DHCP relay agent, which forwards DHCP messages between different network segments. A relay attack can bypass security messages a DHCP server or network segment may have in place to inject malicious DHCP messages or access restricted network sections. This can happen if the IP source guard is unused, as it verifies the source of an IP address back on the DHCP snooping database. 
+
+Unauthorized DHCP clients:
+* This is a type of device that connects to the network without permission and gains an IP address from the DHCP server, which then allows the device to consume network resources, install security vulnerabilities, or interfere with other network devices. This can affect a network if there is no MAC address filtering, as it can allow or deny DHCP requests based on MAC addresses. 
+
+https://www.linkedin.com/advice/1/what-most-common-dhcp-security-threats-skills-system-administration-5v74f 
+https://www.telecomhall.net/t/dhcp-operations-and-security-strategies/26736 
 
 ### 2: Name the layer and provide an example of a device that operates at that layer (for the four layers of the hierarchal internetworking model)
 
+![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
+
+A core layer. This is the backbone of your network:
+* Cisco Catalyst 9600 
+
+A distribution layer. This middle layer offers policy-based connectivity and regulates the boundary between the other two layers:
+* Routers 
+
+An access layer, Provides network access to end devices and enforces access control policies:
+* end devices like PCs
+* Switches
+
+https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
+
 ### 3: PAT and Static NAT, explain
+
+Port Address Translation (PAT) are private IP addresses that are translated into the public IP address through port numbers. IPv4 addresses are used but with port numbers. PAT devices use the Source TCP port number as a way to keep track of different sessions. PAT routers use a Source Port along with a table for tracking. PAT is a dynamic of NAT that has two types, Static and Overloaded PAT.
+
+Network Address Translation (NAT) is a private IP address or local address that is translated into a public IP address. NAT can be used to slow down the decline of available IP addresses by translating local IP or Private IP addresses into a global or public IP address. NAT is a method of remapping one IP address space into another by modifying network address information in the Internet Protocol datagram packet headers while in transit across a routing device. NAT also uses IPv4 addresses but it has three types, Static, Dynamic NAT, and PAT/NAT Overloading/IP masquerading.  
+
+https://www.geeksforgeeks.org/difference-between-network-address-translation-nat-and-port-address-translation-pat/
+
+https://github.com/LPouliot/Soph-Fall-NET-215-Network-Protocols/wiki/Notes6
 
 ### 4: Define and primary function of the four layers of the hierarchal internetworking model
 
+![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
+
+A core layer. This is the backbone of your network:
+* Cisco Catalyst 9600 
+
+A distribution layer. This middle layer offers policy-based connectivity and regulates the boundary between the other two layers:
+* Routers 
+
+An access layer, Provides network access to end devices and enforces access control policies:
+* end devices like PCs
+* Switches
+
+https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
+
 ### 5: DHCP order of operations for a new client trying to get an IP address and explain why the last two steps are necessary 
+
+
+
+https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-03%E2%80%901
 
 ### 6: Identifying the following network
 
+
+
 ### 7: Might change: NAT is exclusively for routing...
+
+
 
 ### 8: One DCHP server and many routed subnets (fill in the blank)
 
+
+
 ### 9: DCHP renewal happens with what lease time 
+
+
 
 ### 10: Post address translation is a ___ translation between IP Ranges
 
+
+
 ### 11: Which of the following should be included in a DHCP server's IP pool configuration for a standard client network with expectation of internet access (click all that apply) 
+
+
 
 ### 12: Subnetting chart! 
 
-
+Remember:
+* Pass it down to the next row, so if the /21 is the first row and the /24 is the next row, pass the /21 num down. (There is a chart showing what amount is passed down)
 
