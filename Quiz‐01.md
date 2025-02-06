@@ -39,6 +39,8 @@ An access layer, Provides network access to end devices and enforces access cont
 
 https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
 
+https://docs.google.com/presentation/d/1Y0PnwOEnarzoHEcvyBMmQyHFKZ2EOiV0/edit#slide=id.p1
+
 ***
 
 ### 3: PAT and Static NAT, explain
