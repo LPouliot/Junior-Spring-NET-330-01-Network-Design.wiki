@@ -49,6 +49,8 @@ https://github.com/LPouliot/Soph-Fall-NET-215-Network-Protocols/wiki/Notes6
 
 ### 4: Define and primary function of the four layers of the hierarchal internetworking model
 
+
+
 ![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
 
 A core layer. This is the backbone of your network:
@@ -65,33 +67,67 @@ https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/
 
 ### 5: DHCP order of operations for a new client trying to get an IP address and explain why the last two steps are necessary 
 
+DORA
+
+Discover: Client attempts to discover a DHCP server
+* This is the first message between the server and the client. This message is created by the Client host to discover if there is any DHCP server/servers present in a network or not. This message is then broadcasted to all devices in a network to find the DHCP server. 
+
+Offer: IP lease offer from server to client
+* 
+
+_Request: Client requests to use the IP lease sent by the server_
+* 
+
+_Acknowledgement: Server sends acknowledgement to client that the lease was accepted._
+* 
+
 
 
 https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-03%E2%80%901
 
+https://www.geeksforgeeks.org/dynamic-host-configuration-protocol-dhcp/
+
 ### 6: Identifying the following network
 
-
+You got this! 
 
 ### 7: Might change: NAT is exclusively for routing...
 
+No, it can be used for other things too! Such as Firewalls, Load Balancers, and Gateways & Proxy Servers
+
+https://www.geeksforgeeks.org/network-address-translation-nat/ 
+
+https://www.comptia.org/content/guides/what-is-network-address-translation#:~:text=NAT%20stands%20for%20network%20address,as%20do%20most%20home%20routers. 
+
+### 8: One DHCP server and many routed subnets (fill in the blank)
 
 
-### 8: One DCHP server and many routed subnets (fill in the blank)
 
+### 9: DHCP renewal happens with what lease time 
 
+The client starts to renew a lease when half of the lease time has passed. For example, for an 8-hour lease, the client will attempt to renew the lease after 4 hours.
 
-### 9: DCHP renewal happens with what lease time 
-
-
+https://www.ibm.com/docs/en/i/7.4?topic=concepts-leases
 
 ### 10: Post address translation is a ___ translation between IP Ranges
 
+Network Address
 
+Port address translation (PAT) is a type of network address translation (NAT) that maps a network's private internal IPv4 addresses to a single public IP address. NAT is a process that routers use to translate internal, nonregistered IP addresses to external, registered IP addresses
+
+https://www.techtarget.com/searchnetworking/definition/Port-Address-Translation-PAT#:~:text=Port%20address%20translation%20(PAT)%20is,to%20external%2C%20registered%20IP%20addresses. 
 
 ### 11: Which of the following should be included in a DHCP server's IP pool configuration for a standard client network with expectation of internet access (click all that apply) 
 
+Valid TCP/IP configuration parameters for all clients on the network.
 
+Valid IP addresses, maintained in a pool for assignment to clients, as well as excluded addresses.
+
+Reserved IP addresses associated with particular DHCP clients. This allows consistent assignment of a single IP address to a single DHCP client.
+
+The lease duration, or the length of time for which the IP address can be used before a lease renewal is required.
+
+https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top 
 
 ### 12: Subnetting chart! 
 
