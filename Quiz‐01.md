@@ -27,19 +27,22 @@ https://www.telecomhall.net/t/dhcp-operations-and-security-strategies/26736
 
 ![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
 
+Border (not in all architectures)
+* Connect to Internet (Routing/Layer 3)
+
 A core layer. This is the backbone of your network:
-* Cisco Catalyst 9600 
+* Dumb and Fast (Switching/Layer 2
 
 A distribution layer. This middle layer offers policy-based connectivity and regulates the boundary between the other two layers:
-* Routers 
+* Smart! (Routing/Layer 3)
 
 An access layer, Provides network access to end devices and enforces access control policies:
-* end devices like PCs
-* Switches
-
-https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
+* Wireless AP’s and Switches
+* Access VLANs (Layer 2)
 
 https://docs.google.com/presentation/d/1Y0PnwOEnarzoHEcvyBMmQyHFKZ2EOiV0/edit#slide=id.p1
+
+https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
 
 ***
 
@@ -59,15 +62,19 @@ https://github.com/LPouliot/Soph-Fall-NET-215-Network-Protocols/wiki/Notes6
 
 ![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
 
+Border (not in all architectures)
+* Connect to Internet (Routing/Layer 3)
+
 A core layer. This is the backbone of your network:
-* Cisco Catalyst 9600 
+* Dumb and Fast (Switching/Layer 2
 
 A distribution layer. This middle layer offers policy-based connectivity and regulates the boundary between the other two layers:
-* Routers 
+* Smart! (Routing/Layer 3)
 
 An access layer, Provides network access to end devices and enforces access control policies:
-* end devices like PCs
-* Switches
+* Wireless AP’s and Switches
+* Access VLANs (Layer 2)
+
 
 https://www.geeksforgeeks.org/three-layer-hierarchical-model-in-cisco/ 
 
