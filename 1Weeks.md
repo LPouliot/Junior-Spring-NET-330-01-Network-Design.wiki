@@ -51,6 +51,8 @@
 
 [Assignment]()
 
+[Reading]()
+
 ***
 ## Week 5:
 
