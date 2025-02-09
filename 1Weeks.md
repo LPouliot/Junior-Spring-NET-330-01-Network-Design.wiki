@@ -51,7 +51,7 @@
 
 [Assignment]()
 
-[Reading]()
+[Reading](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Readings-04)
 
 ***
 ## Week 5:
