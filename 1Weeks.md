@@ -49,7 +49,7 @@
 
 [Lab 4-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-04%E2%80%901)
 
-[Assignment]()
+[Assignment](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901)
 
 [Reading](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Readings-04)
 
