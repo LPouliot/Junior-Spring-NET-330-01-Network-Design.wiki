@@ -54,9 +54,11 @@
 [Reading](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Readings-04)
 
 ***
-## Week 5:
+## Week 5: Small Enterprise Class Lab
 
+[Notes]()
 
+[Lab 5-1]()
 
 ***
 ## Week 6:
