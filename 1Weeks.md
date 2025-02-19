@@ -56,7 +56,7 @@
 ***
 ## Week 5: Small Enterprise Class Lab
 
-[Notes]()
+[Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-05%E2%80%901)
 
 [Lab 5-1]()
 
