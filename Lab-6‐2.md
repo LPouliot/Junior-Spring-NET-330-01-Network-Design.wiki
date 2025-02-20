@@ -19,12 +19,66 @@ Router1  is going to be the NAT device
 
 ## Configure Router Interfaces
 
-> On Router 1: FE 0/0 192.168.0.1/24 and Serial 0/0/0 30.0.0.1/8
-> 
-> On Router 2: FE 0/0 20.0.0.1/8 and Serial 0/0/0 30.0.0.2/8
+On Router 1: FE 0/0 192.168.0.1/24 and Serial 0/0/0 30.0.0.1/8
+```
+Router>enable
+
+Router#configure terminal
+
+Router(config)#hostname R1
+
+R1(config)#interface fastethernet 0/0
+
+R1(config-if)#ip address 192.168.0.1 255.255.255.0
+
+R1(config-if)#no shutdown
+
+R1(config-if)#exit
+
+R1(config)#interface serial 0/0/0
+
+R1(config-if)#ip address 30.0.0.1 255.0.0.0
+
+R1(config-if)#no shutdown
+
+R1(config-if)#exit
+```
 
 
+On Router 2: FE 0/0 20.0.0.1/8 and Serial 0/0/0 30.0.0.2/8
+```
+Router>enable
 
+Router#configure terminal
+
+Router(config)#hostname R2
+
+R2(config)#interface fastethernet 0/0
+
+R2(config-if)#ip address 20.0.0.1 255.0.0.0
+
+R2(config-if)#no shutdown
+
+R2(config-if)#exit
+
+R2(config)#interface serial 0/0/0
+
+R2(config-if)#ip address 30.0.0.2 255.0.0.0
+
+R2(config-if)#no shutdown
+
+R2(config-if)#exit
+```
+
+## Configure Routing
+
+On Router 1: Set the Default Route (or Gateway of Last Resort) to Router 2
+
+```
+ip route 0.0.0.0 0.0.0.0 30.0.0.2
+```
+
+At this point, there should be no connectivity between the PC's and the external networks/server. Ping will fail to 20.0.0.2
 
 
 
