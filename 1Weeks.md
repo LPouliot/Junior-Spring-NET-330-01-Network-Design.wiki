@@ -61,9 +61,19 @@
 [Lab 5-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-05%E2%80%901)
 
 ***
-## Week 6:
+## Week 6: NAT
 
+[Notes]
 
+[Lab 6-1]
+
+[Lab 6-2]
+
+[Lab 6-3]
+
+[Quiz 1 - Study Guide]
+
+[Kahoot](https://create.kahoot.it/details/e986e90f-93bb-47fd-b714-2cc88b4da563)
 
 ***
 ## Week 7:
