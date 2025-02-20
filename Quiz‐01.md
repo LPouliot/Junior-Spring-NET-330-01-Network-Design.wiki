@@ -123,9 +123,10 @@ https://www.comptia.org/content/guides/what-is-network-address-translation#:~:te
 
 ### 9: DHCP renewal happens with what lease time 
 
-The client starts to renew a lease when half of the lease time has passed. For example, for an 8-hour lease, the client will attempt to renew the lease after 4 hours.
+50!
 
-https://www.ibm.com/docs/en/i/7.4?topic=concepts-leases
+(Can be found in notes)
+
 
 ***
 
