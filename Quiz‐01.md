@@ -2,6 +2,36 @@
 
 ## These questions are made for you to think (Provide References of what is used!)
 
+### Take a look at notes taken from class 
+
+***
+
+## What's gonna be on the quiz
+
+Questions will be short answer with some multiple choice and other formats.
+
+Topics include but not limited to:
+
+Parsing IP Headers
+* Subnet masking and valid host ranges
+* Subnet design
+* DHCP- protocol and packet exchange
+* DHCP Service design consideration
+* DHCP Server - general configuration
+
+Hierarchical Internetworking Model
+* Access(Edge) Layer
+* Distribution Layer
+* Core Layer
+* Border Layer
+* Devices used at the Different Layers
+
+Network Address Translation
+* NAT Definition
+* Why use NAT
+* IP Masquerading
+* Types of NAT
+
 ***
 
 ### 1: What are the security risks involved with DHCP:
