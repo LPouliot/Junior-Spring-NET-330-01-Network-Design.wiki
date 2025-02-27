@@ -76,9 +76,9 @@
 [Kahoot](https://create.kahoot.it/details/e986e90f-93bb-47fd-b714-2cc88b4da563)
 
 ***
-## Week 7:
+## Week 7: DNS?
 
-
+[Notes]()
 
 ***
 ## Week 8:
