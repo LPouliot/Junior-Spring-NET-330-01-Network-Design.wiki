@@ -148,6 +148,8 @@ https://www.comptia.org/content/guides/what-is-network-address-translation#:~:te
 
 ### 8: One DHCP server and many routed subnets (fill in the blank)
 
+What must be configured on the routers when there are multiple routed subnets, (a specific command) (DHCP helper) 
+* ip helper-address
 
 ***
 
