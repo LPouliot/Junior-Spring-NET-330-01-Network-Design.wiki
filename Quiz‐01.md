@@ -59,18 +59,31 @@ https://www.telecomhall.net/t/dhcp-operations-and-security-strategies/26736
 
 ![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
 
-Border (not in all architectures)
-* Connect to Internet (Routing/Layer 3)
+Border layer:
+This layer includes the network devices that connect an enterprise network to the internet. 
 
-A core layer. This is the backbone of your network:
+* Connect to Internet (Routing/Layer 3 and up)
+* Border firewall/load balancers/ IPS
+
+Core layer:
+
+This is the backbone of the network, providing high speed and highly redundant forward services to move packets between the distribution layer. They are the most powerful when it comes to forward power but they are not smart, only including layer two switching. 
+
 * Dumb and Fast (Switching/Layer 2
 
-A distribution layer. This middle layer offers policy-based connectivity and regulates the boundary between the other two layers:
-* Smart! (Routing/Layer 3)
+Distribution layer:
 
-An access layer, Provides network access to end devices and enforces access control policies:
+This middle layer offers policy-based connectivity and regulates the boundary between the other two layers. It is the smart layer, involving routing, filtering, and QoS policies. They also include managing branch-office WAN connections. 
+
+* Smart! (Routing/Layer 3 switches)
+
+Access layer:
+
+This provides network access to end devices and enforces access control policies. This layer is also known as the desktop layer because it focuses on connecting clients like workstations in the network. These are commonly known as the switching platforms. 
+
 * Wireless AP’s and Switches
 * Access VLANs (Layer 2)
+
 
 https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-04%E2%80%901
 
@@ -92,18 +105,21 @@ https://github.com/LPouliot/Soph-Fall-NET-215-Network-Protocols/wiki/Notes6
 
 ![image](https://github.com/user-attachments/assets/59823bd8-6a5a-4288-9955-c1ad77b7418e)
 
-Border (not in all architectures)
-* Connect to Internet (Routing/Layer 3)
+Border layer:
+* This layer includes the network devices that connect an enterprise network to the internet. 
 
-A core layer. This is the backbone of your network:
-* Dumb and Fast (Switching/Layer 2
 
-A distribution layer. This middle layer offers policy-based connectivity and regulates the boundary between the other two layers:
-* Smart! (Routing/Layer 3)
+Core layer:
+* This is the backbone of the network, providing high speed and highly redundant forward services to move packets between the distribution layer. 
 
-An access layer, Provides network access to end devices and enforces access control policies:
-* Wireless AP’s and Switches
-* Access VLANs (Layer 2)
+
+Distribution layer:
+* This middle layer offers policy-based connectivity and regulates the boundary between the other two layers. It is the smart layer, involving routing, filtering, and QoS policies. 
+
+
+Access layer:
+* This provides network access to end devices and enforces access control policies. It focuses on connecting clients like workstations in the network. 
+
 
 
 https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-04%E2%80%901
@@ -115,15 +131,19 @@ https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-0
 DORA
 
 Discover: Client attempts to discover a DHCP server
-* This is the first message between the server and the client. This message is created by the Client host to discover if there is any DHCP server/servers present in a network or not. This message is then broadcasted to all devices in a network to find the DHCP server. 
+
 
 Offer: IP lease offer from server to client
 
 
-_Request: Client requests to use the IP lease sent by the server_
+Request: Client requests to use the IP lease sent by the server
+
+The client requesting the IP lease sent by the server responds with an ARP to see if there are any other hosts present in the network with the same IP address. If there is no host with the same configurations, then the message is broadcasted showing the acceptance of the IP address. This is important to the DORA process as it ensures that no client has the same unique IP address, as that would create major complications for those two devices
 
 
-_Acknowledgement: Server sends acknowledgement to client that the lease was accepted._
+Acknowledgement: Server sends acknowledgement to client that the lease was accepted.
+
+The server will many an entry of the client host with the IP address and lease time, ensuring that the IP address will not be given to any other client. This ensures a centralized management of IP addresses with automated TCP/IP configuration. This also ensures the proper recycle of IP addresses when lease time is up, reducing the number of IP addresses required.
 
 
 https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-03%E2%80%901
@@ -181,6 +201,17 @@ Valid IP addresses, maintained in a pool for assignment to clients, as well as e
 Reserved IP addresses associated with particular DHCP clients. This allows consistent assignment of a single IP address to a single DHCP client.
 
 The lease duration, or the length of time for which the IP address can be used before a lease renewal is required.
+
+
+CNAME Record Address
+
+Default Gateway (this one)
+
+DNS Server Address 
+
+Subnet Mask (this one)
+
+Host IP Range
 
 https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
  
