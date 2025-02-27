@@ -71,7 +71,7 @@
 
 [Lab 6-3]
 
-[Quiz 1 - Study Guide]
+[Quiz 1 - Study Guide](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Quiz%E2%80%9001)
 
 [Kahoot](https://create.kahoot.it/details/e986e90f-93bb-47fd-b714-2cc88b4da563)
 
