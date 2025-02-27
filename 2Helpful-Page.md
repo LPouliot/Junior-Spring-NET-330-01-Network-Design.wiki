@@ -93,7 +93,7 @@ Therefore: Subnet ID: 10.0.0.0 and Host ID:55
 
 *** 
 
-## [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html) Eh- confusing 
+## [IP Subnet Calculator Colocation America](https://www.colocationamerica.com/ip-calculator) 
 
 ## [IP Calculator](https://jodies.de/ipcalc) Shows the binary 
 
