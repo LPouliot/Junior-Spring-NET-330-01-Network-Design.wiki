@@ -161,7 +161,7 @@ Identify the role of the following addresses:
 Valid Host Address
 * 129.170.35.144
 
-Not Part of Network
+Broadcast Address
 * 129.170.33.255
 
 Valid Host Address
