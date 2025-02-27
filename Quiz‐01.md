@@ -154,7 +154,21 @@ https://www.geeksforgeeks.org/dynamic-host-configuration-protocol-dhcp/
 
 ### 6: Identifying the following network
 
-You got this! 
+Consider the following network: 129.170.32.0/22
+
+Identify the role of the following addresses:
+
+Valid Host Address
+* 129.170.35.144
+
+Not Part of Network
+* 129.170.33.255
+
+Valid Host Address
+* 129.170.36.12
+
+Network Address
+* 129.170.34.0
 
 ***
 
