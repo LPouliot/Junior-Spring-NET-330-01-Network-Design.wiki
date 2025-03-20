@@ -69,7 +69,7 @@
 
 [Lab 6-2](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-06%E2%80%902)
 
-[Lab 6-3]
+[Lab 6-3](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-06%E2%80%903)
 
 [Quiz 1 - Study Guide](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Quiz%E2%80%9001)
 
@@ -83,7 +83,11 @@
 ***
 ## Week 8: OSPF
 
+[Notes]()
 
+[Lab 8-1]
+
+[Assignment]
 
 
 ***
