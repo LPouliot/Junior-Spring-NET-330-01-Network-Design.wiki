@@ -81,7 +81,8 @@
 [Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-07%E2%80%901)
 
 ***
-## Week 8:
+## Week 8: OSPF
+
 
 
 
