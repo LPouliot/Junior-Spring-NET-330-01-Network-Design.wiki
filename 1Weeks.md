@@ -87,7 +87,7 @@
 
 [Lab 8-1]
 
-[Assignment]
+[Assignment](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-08%E2%80%901)
 
 
 ***
