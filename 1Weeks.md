@@ -85,7 +85,7 @@
 
 [Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-08%E2%80%901)
 
-[Lab 8-1]
+[Lab 8-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-08%E2%80%901)
 
 [Assignment](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-08%E2%80%901)
 
@@ -93,6 +93,11 @@
 ***
 ## Week 9:
 
+[Notes]
+
+[Lab 9-1]
+
+[Lab 9-2]
 
 
 ***
