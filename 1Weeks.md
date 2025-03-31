@@ -103,6 +103,13 @@
 ***
 ## Week 10:
 
+[Notes]
+
+[Lab 10-1]
+
+[Quiz 2 - Study Guide]()
+
+[Kahoot](https://create.kahoot.it/details/net-330-quiz-2-prep-fa20/df40d2d8-925a-448a-ae99-6df559ad1c78)
 
 
 ***
