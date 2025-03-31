@@ -107,7 +107,7 @@
 
 [Lab 10-1]
 
-[Quiz 2 - Study Guide]()
+[Quiz 2 - Study Guide](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Quiz%E2%80%9002)
 
 [Kahoot](https://create.kahoot.it/details/net-330-quiz-2-prep-fa20/df40d2d8-925a-448a-ae99-6df559ad1c78)
 
