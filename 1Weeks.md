@@ -103,7 +103,7 @@
 ***
 ## Week 10: Network Zoning
 
-[Notes]
+[Notes](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Notes-10%E2%80%901)
 
 [Lab 10-1]
 
