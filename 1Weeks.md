@@ -115,11 +115,11 @@
 ***
 ## Week 11: IPv6
 
-[Notes]
+[Notes]()
 
 [Lab 10-1]
 
-[Lecture 12-1]
+[Assignment]()
 
 ***
 ## Week 12:
