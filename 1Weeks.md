@@ -121,9 +121,13 @@
 
 
 ***
-## Week 12:
+## Week 12: VPN
 
+[Notes]
 
+[lab 12-1]
+
+[Assignment]
 
 ***
 ## Week 13:
