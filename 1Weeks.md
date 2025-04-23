@@ -130,7 +130,7 @@ Break
 
 [Notes]
 
-[lab 13-1]
+[lab 13-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-13%E2%80%901)
 
 [Assignment]
 
