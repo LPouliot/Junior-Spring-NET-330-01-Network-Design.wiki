@@ -125,7 +125,7 @@
 
 [Notes]
 
-[lab 12-1]
+[lab 12-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-12%E2%80%901)
 
 [Assignment]
 
