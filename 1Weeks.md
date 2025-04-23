@@ -132,7 +132,7 @@ Break
 
 [lab 13-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-13%E2%80%901)
 
-[Assignment]
+[Assignment](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Assignment-13%E2%80%901)
 
 ***
 ## Week 14:
