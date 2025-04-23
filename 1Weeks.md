@@ -128,7 +128,7 @@ Break
 ***
 ## Week 13: VPN
 
-[Notes]
+[Notes](https://docs.google.com/presentation/d/1_yrJ3tG1Zj899HmPZz103touoqx80LYb/edit?slide=id.p1#slide=id.p1)
 
 [lab 13-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-13%E2%80%901)
 
@@ -137,7 +137,9 @@ Break
 ***
 ## Week 14:
 
+[Notes](https://docs.google.com/presentation/d/1IDxf7ZvQJyrDbUK31gyuHficTGDzWkEn/edit?slide=id.p1#slide=id.p1)
 
+[lab 14-1]
 
 ***
 ## Week 15:
