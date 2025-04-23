@@ -121,18 +121,18 @@
 
 
 ***
-## Week 12: VPN
+## Week 12: Break
+
+Break
+
+***
+## Week 13: VPN
 
 [Notes]
 
-[lab 12-1](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/Lab-12%E2%80%901)
+[lab 13-1]
 
 [Assignment]
-
-***
-## Week 13:
-
-
 
 ***
 ## Week 14:
