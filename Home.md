@@ -4,8 +4,6 @@
 
 ## [Weeks](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/1Weeks)
 
-## [Drive](https://drive.google.com/drive/u/0/folders/1d4skcgu6HjIApUd0yikh6rpxgPvjJL8b)
-
 ## [Canvas](https://champlain.instructure.com/courses/2409362)
 
 ## [Helpful Page](https://github.com/LPouliot/Junior-Spring-NET-330-01-Network-Design/wiki/2Helpful-Page)
